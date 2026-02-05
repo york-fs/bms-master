@@ -11784,7 +11784,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "30n"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "7a751373-08b4-4ce9-bf99-18624261a80c")
@@ -11819,7 +11819,7 @@
 				)
 			)
 		)
-		(property "Dist #" "C1591"
+		(property "Dist #" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11832,7 +11832,7 @@
 				)
 			)
 		)
-		(property "Mfr" "Samsung"
+		(property "Mfr" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11845,7 +11845,7 @@
 				)
 			)
 		)
-		(property "Mfr #" "CL10B104KB8NNNC"
+		(property "Mfr #" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11858,7 +11858,7 @@
 				)
 			)
 		)
-		(property "Dist" "LCSC"
+		(property "Dist" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

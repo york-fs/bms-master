@@ -6811,7 +6811,7 @@
 		)
 		(uuid "77967a81-96ae-4a2f-9aa9-6b6bac19dc1c")
 	)
-	(text "~300 ms timeout"
+	(text "~100 ms timeout"
 		(exclude_from_sim no)
 		(at 187.96 96.52 0)
 		(effects
@@ -16463,7 +16463,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "30n"
 			(at 201.93 96.5262 0)
 			(effects
 				(font
@@ -16499,7 +16499,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dist #" "C1591"
+		(property "Dist #" ""
 			(at 199.39 95.25 0)
 			(effects
 				(font
@@ -16508,7 +16508,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr" "Samsung"
+		(property "Mfr" ""
 			(at 199.39 95.25 0)
 			(effects
 				(font
@@ -16517,7 +16517,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mfr #" "CL10B104KB8NNNC"
+		(property "Mfr #" ""
 			(at 199.39 95.25 0)
 			(effects
 				(font
@@ -16526,7 +16526,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dist" "LCSC"
+		(property "Dist" ""
 			(at 199.39 95.25 0)
 			(effects
 				(font

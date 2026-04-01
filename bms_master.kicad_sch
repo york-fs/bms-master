@@ -1549,7 +1549,7 @@
 					(hide yes)
 				)
 			)
-			(property "Sim.Pin" "1=K 2=A"
+			(property "Sim.Pins" "1=K 2=A"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2183,6 +2183,376 @@
 						)
 					)
 					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED_Small_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at -1.27 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "LED_Small"
+				(at -4.445 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode, small symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode light-emitting-diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_Small_1_0_1"
+				(polyline
+					(pts
+						(xy -0.762 -1.016) (xy -0.762 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy -0.508 1.27) (xy -0.254 1.27) (xy -0.508 1.27) (xy -0.508 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.778) (xy 0.254 1.778) (xy 0 1.778) (xy 0 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy -0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_Small_1_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.778)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.778)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED_Small_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at -1.27 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "LED_Small"
+				(at -4.445 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode, small symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode light-emitting-diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_Small_2_0_1"
+				(polyline
+					(pts
+						(xy -0.762 -1.016) (xy -0.762 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.762) (xy -0.508 1.27) (xy -0.254 1.27) (xy -0.508 1.27) (xy -0.508 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.778) (xy 0.254 1.778) (xy 0 1.778) (xy 0 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0) (xy -0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_Small_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.778)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.778)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -12697,7 +13067,7 @@
 			(uuid "024d79f7-d3b1-452b-b6b0-b465ebfa84f3")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "D3")
 					(unit 1)
@@ -13513,7 +13883,7 @@
 			(uuid "9319502b-0b69-45a1-8281-193d40a4d999")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "J1")
 					(unit 1)
@@ -13619,7 +13989,7 @@
 			(uuid "8cef95b8-8056-492a-8026-b3e1fff767e4")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "U2")
 					(unit 1)
@@ -13725,7 +14095,7 @@
 			(uuid "233cf022-cad0-493e-a7f2-fd5f816e88bb")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "C16")
 					(unit 1)
@@ -13937,7 +14307,7 @@
 			(uuid "fa450b9d-e960-4741-a38b-02e626a56265")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "D6")
 					(unit 1)
@@ -14128,7 +14498,7 @@
 			(uuid "fe1be167-9c30-4409-9b85-34a211d9d97d")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "U5")
 					(unit 1)
@@ -14243,7 +14613,7 @@
 			(uuid "5b777518-cd23-4b59-9b06-a3ab9bef5304")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "U8")
 					(unit 1)
@@ -14520,7 +14890,7 @@
 			(uuid "1803326c-adf9-4588-8c9e-87129c6e9f86")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "C24")
 					(unit 1)
@@ -14885,7 +15255,7 @@
 			(uuid "4879c510-b076-4ae4-949d-fdb343213972")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "U9")
 					(unit 1)
@@ -15359,7 +15729,7 @@
 			(uuid "ca884e23-0be4-464f-99f7-7ff58228970d")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "C3")
 					(unit 1)
@@ -15465,7 +15835,7 @@
 			(uuid "16f07418-562f-4395-afbd-6820371c7fe0")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "C25")
 					(unit 1)
@@ -16084,7 +16454,7 @@
 			(uuid "4c594a8d-dcca-4dca-a0f0-27a917f11624")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "U10")
 					(unit 1)
@@ -16182,6 +16552,15 @@
 			)
 		)
 		(property "Sim.Pin" "1=K 2=A"
+			(at 267.97 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
 			(at 267.97 133.35 0)
 			(effects
 				(font
@@ -16331,7 +16710,7 @@
 			(uuid "68836bac-4025-4fe6-9a74-09ab83437279")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "R4")
 					(unit 1)
@@ -16436,7 +16815,7 @@
 			(uuid "79f8a71f-556e-4e82-bd8e-e71397ac4052")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "C18")
 					(unit 1)
@@ -16715,7 +17094,7 @@
 			(uuid "4e2c801c-9321-4ece-8c26-655c82972086")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "R34")
 					(unit 1)
@@ -16781,7 +17160,7 @@
 			(uuid "fd141af0-0cb5-4d74-b750-54669b761deb")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "TP4")
 					(unit 1)
@@ -17945,7 +18324,7 @@
 			(uuid "121cc169-6b67-4cbe-b211-83c82935a819")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "J4")
 					(unit 1)
@@ -19191,7 +19570,7 @@
 			(uuid "c32f46a9-52ff-40b2-9406-ec6e9dc2cd92")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "C23")
 					(unit 1)
@@ -19363,7 +19742,7 @@
 			(uuid "b809d28b-ebd0-40fa-b430-e25c377abdef")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "C22")
 					(unit 1)
@@ -19468,7 +19847,7 @@
 			(uuid "2bb1fbaa-4827-493b-bbee-a599e81e8043")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "R30")
 					(unit 1)
@@ -20079,7 +20458,7 @@
 			(uuid "97f36b73-8575-4f84-9989-2d1e13034281")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "R11")
 					(unit 1)
@@ -20213,7 +20592,7 @@
 			(uuid "d1d4f865-a33e-48c3-a55a-63e2bc65d159")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "H1")
 					(unit 1)
@@ -20317,7 +20696,7 @@
 			(uuid "7346408d-5b17-42c1-8704-f09e0cfff045")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "R27")
 					(unit 1)
@@ -20554,7 +20933,7 @@
 			(uuid "70e8c888-a2cb-4d01-ab9a-235f88edad3e")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "D7")
 					(unit 1)
@@ -21277,7 +21656,7 @@
 			(uuid "6ce04848-f628-47f6-81dc-b2cb16c9ed2e")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "C13")
 					(unit 1)
@@ -21967,7 +22346,7 @@
 			(uuid "7699f584-1c33-418f-b298-78ab2fdfdbe9")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "R14")
 					(unit 1)
@@ -22224,7 +22603,7 @@
 			(uuid "9a0762b5-1443-4dd4-aadc-9296a3a26261")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "U6")
 					(unit 1)
@@ -22419,7 +22798,7 @@
 			(uuid "af5c97e5-34af-4643-bfb7-905acc0201d6")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "U1")
 					(unit 1)
@@ -22730,7 +23109,7 @@
 			(uuid "196a8e20-0303-4140-992b-ba5376b3630a")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "Q2")
 					(unit 1)
@@ -23022,6 +23401,7 @@
 		)
 	)
 	(symbol
+		(lib_name "LED_Small_1")
 		(lib_id "Device:LED_Small")
 		(at 77.47 39.37 90)
 		(unit 1)
@@ -23121,6 +23501,15 @@
 				(hide yes)
 			)
 		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 77.47 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "64860c14-3b99-4e12-948c-0b847267566c")
 		)
@@ -23128,7 +23517,7 @@
 			(uuid "51db08dc-7deb-4403-a9e3-a91298c2fa35")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "D1")
 					(unit 1)
@@ -23471,7 +23860,7 @@
 			(uuid "0e33b658-e8c8-4244-92c7-6e097e19d6f8")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "R5")
 					(unit 1)
@@ -24026,7 +24415,7 @@
 			(uuid "346b3ae6-5308-43df-9960-f9f4ff76a0e1")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "R17")
 					(unit 1)
@@ -24133,7 +24522,7 @@
 			(uuid "950f53c2-8e4c-4273-bc1f-98c2379d2698")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "U3")
 					(unit 1)
@@ -24244,7 +24633,7 @@
 			(uuid "c4a6e60c-f09a-41aa-938a-f6ad8e9ce065")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "Q1")
 					(unit 1)
@@ -24549,7 +24938,7 @@
 			(uuid "b4d439f4-f07b-4187-ad47-54fb3870167a")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "#PWR01")
 					(unit 1)
@@ -24732,6 +25121,7 @@
 		)
 	)
 	(symbol
+		(lib_name "LED_Small_2")
 		(lib_id "Device:LED_Small")
 		(at 259.08 68.58 180)
 		(unit 1)
@@ -24821,6 +25211,15 @@
 			)
 		)
 		(property "Sim.Pin" "1=K 2=A"
+			(at 259.08 68.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
 			(at 259.08 68.58 0)
 			(effects
 				(font
@@ -26415,7 +26814,7 @@
 			(uuid "47f5fda4-9ea3-42b8-9997-4ac13d59f188")
 		)
 		(instances
-			(project ""
+			(project "bms_master"
 				(path "/ff788b45-a486-492a-a3f3-4e15ca08a026"
 					(reference "U7")
 					(unit 1)

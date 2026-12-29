@@ -1,0 +1,13 @@
+(version 1)
+# Tractive system (TS) to low voltage isolation. EV 4.3.6 needs 3 mm through air and 4 mm coated. The plan aims for 8 mm.
+# The unused centre taps of T1 sit on its TS side, so they count as TS.
+(rule "TS to LV isolation"
+	(constraint clearance (min 8mm))
+	(condition "A.NetName == '*TS_COM*' && B.NetName != '*TS_COM*' && B.NetName != '*A_CT_ISO*' && B.NetName != '*B_CT_ISO*' && B.NetName != ''"))
+(rule "T1 unused TS taps to LV"
+	(constraint clearance (min 8mm))
+	(condition "(A.NetName == '*A_CT_ISO*' || A.NetName == '*B_CT_ISO*') && B.NetName != '*TS_COM*' && B.NetName != '*A_CT_ISO*' && B.NetName != '*B_CT_ISO*' && B.NetName != ''"))
+# A short across the shutdown nets could bypass the latch relays, so keep every one of them well apart from everything else.
+(rule "Shutdown circuit spacing"
+	(constraint clearance (min 0.5mm))
+	(condition "A.NetName == 'SDN_*' && B.NetName != A.NetName"))

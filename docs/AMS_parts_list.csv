@@ -1,0 +1,55 @@
+Qty,References,Value,Footprint,Manufacturer,Part number,Team list (28 Dec 2026)
+16,C1 C4 C6 C7 C10 C11 C12 C13 C14 C15 C22 C33 C37 C41 C43 C45,1u,C_0603_1608Metric,Wurth Elektronik,885012206126,In stock
+14,C2 C8 C9 C42 C44 C46 C47 C48 C49 C50 C51 C52 C53 C54,10n,C_0603_1608Metric,Wurth Elektronik,885012206089,In stock
+1,C3,22u,CP_Elec_6.3x5.4,Wurth Elektronik,865080643008,In stock
+1,C5,10u,C_1206_3216Metric,Wurth Elektronik,885012108021,In stock
+1,D1,SMAJ24CA,D_SMA,Littelfuse,SMAJ24CA,Not on list
+3,D2 D11 D14,Green,LED_0603_1608Metric,Wurth Elektronik,150060VS75000,Not on list
+2,D3 D5,NSR0530H,D_SOD-323,onsemi,NSR0530H,"On list, not stocked"
+1,J21,Connector,MolexMicrofitPlus1x2,Molex,2157601022,In stock
+1,R1,360k,R_0603_1608Metric,Vishay,CRCW0603360KFKEA,Not on list
+2,R2 R3,30k,R_0603_1608Metric,Vishay,CRCW060330K0FKEA,Not on list
+1,R4,8.25k,R_0603_1608Metric,Vishay,CRCW06038K25FKEA,Not on list
+31,R5 R7 R8 R9 R10 R11 R12 R16 R17 R18 R19 R20 R22 R30 R33 R34 R37 R38 R40 R42 R43 R44 R47 R48 R51 R56 R58 R61 R62 R66 R69,10k,R_0603_1608Metric,Wurth Elektronik,560112116005,In stock
+3,R6 R77 R79,47k,R_0603_1608Metric,Wurth Elektronik,560112116025,In stock
+1,U1,TPS26625,VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm,Texas Instruments,TPS26625DRCR,"On list, not stocked"
+1,U2,TPS7B88,TO-252-2,Texas Instruments,TPS7B8850QKVURQ1,In stock
+1,U3,MCP1700T-3302E/MB,SOT-89-3,Microchip Tech,MCP1700T-3302E/MB,In stock
+7,C16 C17 C19 C25 C26 C34 C38,100n,C_0603_1608Metric,Wurth Elektronik,885012206095,In stock
+1,C18,47n,C_0603_1608Metric,Wurth Elektronik,885012206093,In stock
+2,C20 C21,22p,C_0603_1608Metric,Wurth Elektronik,885012006053,In stock
+3,D4 D12 D15,Red,LED_0603_1608Metric,Foshan NationStar Optoelectronics,NCD0603R1,"On list, not stocked"
+1,J7,Connector,IDC-Connector-2x3,hanxia,HX JN1.27-2x3P ZZ H4.9,Not on list
+1,R13,470,R_0603_1608Metric,Wurth Elektronik,560112116067,In stock
+4,R14 R15 R59 R64,4k7,R_0603_1608Metric,Wurth Elektronik,560112116006,In stock
+1,SW1,RST,SW_Push_1P1T_NO_Vertical_Wuerth_434133025816,ALPSALPINE,SKRPACE010,In stock
+1,U4,STM32G474RET6,LQFP-64_10x10mm_P0.5mm,STMicroelectronics,STM32G474RET6,"On list, not stocked"
+1,U5,TPS3851G33S,VSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm,Texas Instruments,TPS3851G33SDRBR,"On list, not stocked"
+1,U6,M24C64-R,SOIC-8_3.9x4.9mm_P1.27mm,STMicroelectronics,M24C64-RMN6TP,In stock
+1,Y1,8M,Crystal_SMD_5032-2Pin_5.0x3.2mm,YXC,X50328MSB2GI,Not on list
+2,C23 C24,220n,C_0603_1608Metric,Wurth Elektronik,885012206125,In stock
+10,C27 C28 C29 C30 C31 C32 C35 C36 C39 C40,100p,C_0603_1608Metric,Wurth Elektronik,885012006057,In stock
+2,D6 D7,ESD562-Q1,SOT-23,Texas Instruments,ESD562DBZRQ1,Not on list
+2,J1 J2,Connector,MolexMicrofitPlus1x2,Molex,2157601012,Not on list
+18,R21 R39 R45 R50 R52 R54 R57 R60 R63 R65 R68 R70 R72 R76 R78 R80 R82 R84,100k,R_0603_1608Metric,Wurth Elektronik,560112116004,In stock
+8,R23 R26 R32 R36 R41 R46 R49 R67,1k,R_0603_1608Metric,Wurth Elektronik,560112116014,In stock
+4,R24 R25 R27 R28,51,R_0603_1608Metric,Vishay,CRCW060351R0FKEA,Not on list
+1,T1,74942302,WE-BMS_74942302,Wurth Elektronik,74942302,Not on list
+1,U7,BQ79600PWRQ1,TSSOP-16_4.4x5mm_P0.65mm,Texas Instruments,BQ79600PWRQ1,Not on list
+2,D8 D9,ESD2CANFD24,SOT-23,Texas Instruments,ESD2CANFD24DBZR,"On list, not stocked"
+1,J3,Connector,MolexMicrofitPlus2x2-RA,Molex,2125280400,In stock
+1,J22,Connector,MolexMicrofitPlus1x2,Molex,2157601002,In stock
+1,R29,120,R_0603_1608Metric,Wurth Elektronik,560112116119,In stock
+2,U8 U9,TCAN1051HGDRQ1,TCAN1051HGDRQ1,Texas Instruments,TCAN1051HGDRQ1,In stock
+2,J5 J6,Connector,MolexMicrofitPlus1x5,Molex,2157601005,Not on list
+2,R31 R35,15k,R_0603_1608Metric,Wurth Elektronik,560112116035,In stock
+2,D10 D13,1N4007,D_SOD-123F,,1N4007 (SOD-123FL),In stock
+2,K1 K2,G2RL-2A DC12,Relay_DPST_Omron_G2RL-2A,Omron,G2RL-2A DC12,In stock
+8,Q1 Q4 Q6 Q7 Q9 Q10 Q11 Q12,2N7002,SOT-23,Nexperia,"2N7002,215",In stock
+2,Q2 Q8,Si2319CDS,SOT-23,Vishay,SI2319CDS-T1-GE3,In stock
+2,Q3 Q5,AO3400A,SOT-23,Alpha & Omega,AO3400A,In stock
+7,R53 R55 R71 R73 R81 R83 R85,33k,R_0603_1608Metric,Wurth Elektronik,560112116030,In stock
+1,J4,Connector,MolexMicrofitPlus1x3,Molex,2157601043,In stock
+1,J23,Connector,MolexMicrofitPlus1x4,Molex,2157601004,In stock
+1,J24,Connector,MolexMicrofitPlus1x2,Molex,2157601032,In stock
+2,R74 R75,2.2k,R_0603_1608Metric,Wurth Elektronik,560112116098,In stock

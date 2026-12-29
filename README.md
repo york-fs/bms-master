@@ -17,6 +17,7 @@ mounting holes as the Bender IR155 IMD, so the two can be stacked.
   * Separate relays, reset only by the reset buttons
   * The IMD latch works without the microcontroller
 * **STM32G474 Microcontroller with Hardware Watchdog**
+* **14-pin STDC14 Programming Header**, the same as on charger-distribution
 * **Two CAN Buses**: car CAN (CAN FD capable) and IVT-S shunt
 * **Two Hall Effect Current Sensor Inputs** as a backup to the shunt
 * **eFuse and TVS Protected 12 V Input**

@@ -1,16 +1,115 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "b3236de9-7e00-5e39-8319-00bdf2273664")
 	(paper "A4")
 	(title_block
 		(title "AMS Board (BMS Master)")
-		(date "2026-12-28")
+		(date "2026-12-29")
 		(rev "${REVISION}")
 		(company "York Formula Student")
 	)
 	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Mechanical:MountingHole_Pad"
 			(pin_numbers
 				(hide yes)
@@ -216,12 +315,7 @@
 			(symbol "GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0)
-						(xy 0 -1.27)
-						(xy 1.27 -1.27)
-						(xy 0 -2.54)
-						(xy -1.27 -1.27)
-						(xy 0 -1.27)
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -254,105 +348,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "H"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MountingHole"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Mounting Hole without connection"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "mounting hole"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "MountingHole*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MountingHole_0_1"
-				(circle
-					(center 0 0)
-					(radius 1.27)
-					(stroke
-						(width 1.27)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(rectangle
 		(start 20.32 20.32)
@@ -364,7 +359,79 @@
 		(fill
 			(type none)
 		)
-		(uuid "4657ad6f-6af7-5f5a-8f8a-e895061bfbfb")
+		(uuid "85200b09-0851-58ba-bbce-f4bc5d9939a8")
+	)
+	(text "Car CAN and IVT-S shunt CAN"
+		(exclude_from_sim no)
+		(at 215.9 48.26 0)
+		(effects
+			(font
+				(face "Hack")
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "1ae0fb49-e995-5b83-a3d6-fca590ac5932")
+	)
+	(text "Backup current sensing"
+		(exclude_from_sim no)
+		(at 33.02 99.06 0)
+		(effects
+			(font
+				(face "Hack")
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "7436207a-fbe5-54b7-b8a9-bdcd0da5a27e")
+	)
+	(text "AMS and IMD relays and lights"
+		(exclude_from_sim no)
+		(at 93.98 99.06 0)
+		(effects
+			(font
+				(face "Hack")
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "849f695e-82cd-5d3c-93fd-ce43ddf4c0a1")
+	)
+	(text "SDC, reset, light and IMD connectors"
+		(exclude_from_sim no)
+		(at 154.94 99.06 0)
+		(effects
+			(font
+				(face "Hack")
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "92790d08-2b3f-50f9-80b8-f45e6ca9302d")
+	)
+	(text "STM32G474, watchdog, EEPROM, SWD"
+		(exclude_from_sim no)
+		(at 93.98 48.26 0)
+		(effects
+			(font
+				(face "Hack")
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "a9184fc3-24ba-52c9-b6d5-0cac6fb717a6")
+	)
+	(text "BQ79600 bridge and isolated ring"
+		(exclude_from_sim no)
+		(at 154.94 48.26 0)
+		(effects
+			(font
+				(face "Hack")
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "b32491e9-9938-5072-80d1-5c2880166d54")
 	)
 	(text "AMS Board"
 		(exclude_from_sim no)
@@ -375,7 +442,827 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "89fbbae4-1324-511c-ba0a-9c187ea37089")
+		(uuid "c85fc3a9-d89f-5971-9cda-f4fecd26527e")
+	)
+	(text "12 V eFuse input, 5 V and 3.3 V"
+		(exclude_from_sim no)
+		(at 33.02 48.26 0)
+		(effects
+			(font
+				(face "Hack")
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "cad4bd52-40e6-552b-92e1-6fc5a8e5cdb3")
+	)
+	(text "H5 and H6 are at the TS end: no copper.\nOutline and holes match the Bender IR155 IMD (140 x 60 mm)."
+		(exclude_from_sim no)
+		(at 81.28 170.18 0)
+		(effects
+			(font
+				(face "Hack")
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "ed50e5c3-a97a-5cfc-a8d0-6455a3022ac1")
+	)
+	(junction
+		(at 33.02 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd6faf61-fc3c-5b3b-ae4d-a8b10b640de0")
+	)
+	(junction
+		(at 53.34 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3b5430b-0941-5d28-8193-8f390d8c6069")
+	)
+	(junction
+		(at 43.18 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e05dc41f-fed6-5c65-9e65-954f00ef3087")
+	)
+	(wire
+		(pts
+			(xy 63.5 167.64) (xy 63.5 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33222d15-58ae-5af3-a445-773db89f87a4")
+	)
+	(wire
+		(pts
+			(xy 43.18 170.18) (xy 53.34 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5320d76c-0632-5191-8b4b-be150649cc63")
+	)
+	(wire
+		(pts
+			(xy 33.02 167.64) (xy 33.02 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "538fcb54-67a2-5430-836a-e2a8e3d4a847")
+	)
+	(wire
+		(pts
+			(xy 53.34 167.64) (xy 53.34 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72d80f9a-677b-59c9-998b-3a68459046fa")
+	)
+	(wire
+		(pts
+			(xy 43.18 167.64) (xy 43.18 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "791634cb-6c55-5a9f-a34d-25b19e9ef894")
+	)
+	(wire
+		(pts
+			(xy 33.02 170.18) (xy 43.18 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ce5e46f-91b1-549b-b948-56f716844a6b")
+	)
+	(wire
+		(pts
+			(xy 53.34 170.18) (xy 63.5 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b671da9f-819c-5944-acf0-c15ee2727c1d")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 63.5 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "374ab8f7-5c6e-5371-9232-79b46b13adbb")
+		(property "Reference" "H4"
+			(at 63.5 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 63.5 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 63.5 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7d456902-f6ec-516a-bac9-779ad857bcdd")
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 83.82 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79563811-40a7-5308-b036-589a1d991737")
+		(property "Reference" "H5"
+			(at 83.82 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 83.82 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4"
+			(at 83.82 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 33.02 170.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7eb4fca9-af53-56d4-917b-2541c7619421")
+		(property "Reference" "#PWR172"
+			(at 33.02 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 33.02 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bbd1dde9-826f-5da2-b989-abacb0752d07")
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(reference "#PWR172")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 93.98 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86efd8c0-30dc-592c-a4b7-322a9bdcac5a")
+		(property "Reference" "H6"
+			(at 93.98 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 93.98 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4"
+			(at 93.98 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 93.98 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(reference "H6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 43.18 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7456faf-9f59-5e98-92b8-3a44f4857385")
+		(property "Reference" "H2"
+			(at 43.18 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 43.18 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 43.18 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33e27294-d01d-5024-816c-83f046957d23")
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 53.34 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7b85447-5301-5549-a4a3-04d27a462256")
+		(property "Reference" "H3"
+			(at 53.34 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 53.34 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 53.34 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a322e8ab-6341-5f11-82f9-2c1c619ad041")
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 33.02 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d9d634dd-aa25-5cac-b3d2-afdd0387e655")
+		(property "Reference" "H1"
+			(at 33.02 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 33.02 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
+			(at 33.02 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 33.02 165.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4fd8d68f-3b1a-5ea5-800a-de5d40858eb3")
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 86.36)
+		(size 50.8 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "33dd48c6-6eb1-5204-9a8e-3715f57d11fc")
+		(property "Sheetname" "Hall Sensors"
+			(at 30.48 85.344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "current_sensor.kicad_sch"
+			(at 30.48 115.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 213.36 35.56)
+		(size 50.8 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6a5728a1-5215-583a-a784-3ffc74957f96")
+		(property "Sheetname" "CAN"
+			(at 213.36 34.544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can.kicad_sch"
+			(at 213.36 64.516 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 91.44 86.36)
+		(size 50.8 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7e6b1e76-a29f-5c56-87f5-14a58769b979")
+		(property "Sheetname" "Latches"
+			(at 91.44 85.344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "latches.kicad_sch"
+			(at 91.44 115.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 86.36)
+		(size 50.8 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9e4aff1c-3aa6-5ec0-9bc0-28ce2f4e405c")
+		(property "Sheetname" "Shutdown Interface"
+			(at 152.4 85.344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "shutdown_interface.kicad_sch"
+			(at 152.4 115.316 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(page "8")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 30.48 35.56)
@@ -394,6 +1281,8 @@
 		(uuid "c76cd25e-e6c6-57b2-a7f1-75c36b7ea741")
 		(property "Sheetname" "Power"
 			(at 30.48 34.544 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -403,6 +1292,8 @@
 		)
 		(property "Sheetfile" "power.kicad_sch"
 			(at 30.48 64.516 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -418,17 +1309,50 @@
 			)
 		)
 	)
-	(text "12 V eFuse input, 5 V and 3.3 V"
+	(sheet
+		(at 152.4 35.56)
+		(size 50.8 27.94)
 		(exclude_from_sim no)
-		(at 33.02 48.26 0)
-		(effects
-			(font
-				(face "Hack")
-				(size 1 1)
-			)
-			(justify left top)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
 		)
-		(uuid "7522b365-1e8a-5e01-aaba-2faad6fa0697")
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cc3a2b06-2842-5170-8cdd-9f70b41f4bbc")
+		(property "Sheetname" "Segment Link"
+			(at 152.4 34.544 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "segment_link.kicad_sch"
+			(at 152.4 64.516 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "bms_master"
+				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
+					(page "4")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 91.44 35.56)
@@ -447,6 +1371,8 @@
 		(uuid "fe03ed4a-8dfd-53e4-ae52-9054720bc77c")
 		(property "Sheetname" "Microcontroller"
 			(at 91.44 34.544 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -456,6 +1382,8 @@
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
 			(at 91.44 64.516 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.1 1.1)
@@ -471,794 +1399,9 @@
 			)
 		)
 	)
-	(text "STM32G474, watchdog, EEPROM, SWD"
-		(exclude_from_sim no)
-		(at 93.98 48.26 0)
-		(effects
-			(font
-				(face "Hack")
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "f06673a3-e429-5154-8a9c-eb4da29aba7d")
-	)
-	(sheet
-		(at 152.4 35.56)
-		(size 50.8 27.94)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "cee54136-ada3-5757-9d6c-54ab15da3b88")
-		(property "Sheetname" "Segment Link"
-			(at 152.4 34.544 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "segment_link.kicad_sch"
-			(at 152.4 64.516 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(page "4")
-				)
-			)
-		)
-	)
-	(text "BQ79600 bridge and isolated ring"
-		(exclude_from_sim no)
-		(at 154.94 48.26 0)
-		(effects
-			(font
-				(face "Hack")
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "3c0cd34e-36f1-5a73-911c-df5b9fb652e4")
-	)
-	(sheet
-		(at 213.36 35.56)
-		(size 50.8 27.94)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "a0b26276-852f-5bd5-94f5-b3a5b794c1ff")
-		(property "Sheetname" "CAN"
-			(at 213.36 34.544 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "can.kicad_sch"
-			(at 213.36 64.516 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(page "5")
-				)
-			)
-		)
-	)
-	(text "Car CAN and IVT-S shunt CAN"
-		(exclude_from_sim no)
-		(at 215.9 48.26 0)
-		(effects
-			(font
-				(face "Hack")
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "00762417-9b40-50aa-88c0-50d5bf347c96")
-	)
-	(sheet
-		(at 30.48 86.36)
-		(size 50.8 27.94)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "e91fb3a5-98ed-51d4-9ab0-2e625e375654")
-		(property "Sheetname" "Hall Sensors"
-			(at 30.48 85.344 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "current_sensor.kicad_sch"
-			(at 30.48 115.316 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(page "6")
-				)
-			)
-		)
-	)
-	(text "Backup current sensing"
-		(exclude_from_sim no)
-		(at 33.02 99.06 0)
-		(effects
-			(font
-				(face "Hack")
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "56fa8244-99e2-515f-94bc-5fa84b57578c")
-	)
-	(sheet
-		(at 91.44 86.36)
-		(size 50.8 27.94)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "4aab46b3-2efc-5a14-a3d2-98d70de18c47")
-		(property "Sheetname" "Latches"
-			(at 91.44 85.344 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "latches.kicad_sch"
-			(at 91.44 115.316 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(page "7")
-				)
-			)
-		)
-	)
-	(text "AMS and IMD relays and lights"
-		(exclude_from_sim no)
-		(at 93.98 99.06 0)
-		(effects
-			(font
-				(face "Hack")
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "89e93930-0ac4-580f-babb-9e581503422b")
-	)
-	(sheet
-		(at 152.4 86.36)
-		(size 50.8 27.94)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "f04cf61c-5131-5b8e-8cc4-34977095e831")
-		(property "Sheetname" "Shutdown Interface"
-			(at 152.4 85.344 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "shutdown_interface.kicad_sch"
-			(at 152.4 115.316 0)
-			(effects
-				(font
-					(size 1.1 1.1)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(page "8")
-				)
-			)
-		)
-	)
-	(text "SDC, reset, light and IMD connectors"
-		(exclude_from_sim no)
-		(at 154.94 99.06 0)
-		(effects
-			(font
-				(face "Hack")
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "1e25c500-c217-50c5-a59e-32e067fb7e16")
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 33.02 165.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "cb4bba6d-6dfe-5bf6-915e-8577ee1f7bd1")
-		(property "Reference" "H1"
-			(at 33.02 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 33.02 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
-			(at 33.02 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4dad2adc-9ec1-5b75-99d8-d776eca983ba")
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(reference "H1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 43.18 165.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "0ffba167-757a-58a6-bc62-3c4e1679ef0d")
-		(property "Reference" "H2"
-			(at 43.18 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 43.18 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
-			(at 43.18 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b16c4f89-7fa5-5cc2-887e-56c557399902")
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(reference "H2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 53.34 165.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "c131ab9a-51e6-5e61-a7e8-0e61753899d3")
-		(property "Reference" "H3"
-			(at 53.34 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 53.34 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
-			(at 53.34 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "828b53c3-8537-522c-b889-e1fa2879fb7e")
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
-		(at 63.5 165.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "53b05f2a-6c5d-557f-bac8-0a193a368627")
-		(property "Reference" "H4"
-			(at 63.5 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MountingHole_Pad"
-			(at 63.5 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4_Pad_Via"
-			(at 63.5 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e8e56cb1-4f92-5200-8eae-1b4cf183f2aa")
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 33.02 170.18 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "b571c07d-4d2a-59bb-933b-ad4bd3662620")
-		(property "Reference" "#PWR169"
-			(at 33.02 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 33.02 173.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "85200b09-0851-58ba-bbce-f4bc5d9939a8")
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(reference "#PWR169")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 83.82 165.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "c85fc3a9-d89f-5971-9cda-f4fecd26527e")
-		(property "Reference" "H5"
-			(at 83.82 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 83.82 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4"
-			(at 83.82 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(reference "H5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 93.98 165.1 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "cad4bd52-40e6-552b-92e1-6fc5a8e5cdb3")
-		(property "Reference" "H6"
-			(at 93.98 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 93.98 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4"
-			(at 93.98 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 93.98 165.1 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(instances
-			(project "bms_master"
-				(path "/b3236de9-7e00-5e39-8319-00bdf2273664"
-					(reference "H6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "H5 and H6 are at the TS end: no copper.\nOutline and holes match the Bender IR155 IMD (140 x 60 mm)."
-		(exclude_from_sim no)
-		(at 81.28 170.18 0)
-		(effects
-			(font
-				(face "Hack")
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "a9184fc3-24ba-52c9-b6d5-0cac6fb717a6")
-	)
-	(text "Rules: at least 3 mm through air and 4 mm over the coated surface between TS and LV (EV 4.3.6). This board must be conformal coated."
-		(exclude_from_sim no)
-		(at 109.22 162.56 0)
-		(effects
-			(font
-				(face "Hack")
-				(size 1 1)
-			)
-			(justify left top)
-		)
-		(uuid "b32491e9-9938-5072-80d1-5c2880166d54")
-	)
-	(wire
-		(pts
-			(xy 33.02 167.64)
-			(xy 33.02 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ae0fb49-e995-5b83-a3d6-fca590ac5932")
-	)
-	(wire
-		(pts
-			(xy 43.18 167.64)
-			(xy 43.18 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7436207a-fbe5-54b7-b8a9-bdcd0da5a27e")
-	)
-	(wire
-		(pts
-			(xy 53.34 167.64)
-			(xy 53.34 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "849f695e-82cd-5d3c-93fd-ce43ddf4c0a1")
-	)
-	(wire
-		(pts
-			(xy 63.5 167.64)
-			(xy 63.5 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92790d08-2b3f-50f9-80b8-f45e6ca9302d")
-	)
-	(wire
-		(pts
-			(xy 33.02 170.18)
-			(xy 43.18 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9d634dd-aa25-5cac-b3d2-afdd0387e655")
-	)
-	(wire
-		(pts
-			(xy 43.18 170.18)
-			(xy 53.34 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fd8d68f-3b1a-5ea5-800a-de5d40858eb3")
-	)
-	(wire
-		(pts
-			(xy 53.34 170.18)
-			(xy 63.5 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7456faf-9f59-5e98-92b8-3a44f4857385")
-	)
-	(junction
-		(at 33.02 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33e27294-d01d-5024-816c-83f046957d23")
-	)
-	(junction
-		(at 43.18 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c7b85447-5301-5549-a4a3-04d27a462256")
-	)
-	(junction
-		(at 53.34 170.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a322e8ab-6341-5f11-82f9-2c1c619ad041")
-	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )

@@ -11,6 +11,557 @@
 		(company "York Formula Student")
 	)
 	(lib_symbols
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Timer:TLC555xD"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -10.16 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TLC555xD"
+				(at 2.54 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+				(at 0 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tlc555.pdf"
+				(at 0 -26.67 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single LinCMOS Timer, 555 compatible, SOIC-8"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "single timer 555"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TLC555xD_0_0"
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 2.54 10.16 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TLC555xD_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TLC555xD_1_1"
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "TRIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "~{RST}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "CONT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "THRES"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "DISCH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -2417,7 +2968,7 @@
 		)
 		(uuid "54e4e328-a9e3-5cce-bf3e-3933b2f28c20")
 	)
-	(text "Relay holds itself on through contact 23-24. Losing OK or 12 V drops it, and only the reset button can close it again (EV 6.1.6).\nNo power-up pulse: both lights stay on until reset. The light goes out only when the coil is held AND the OK signal is high.\nThe reset button only switches a MOSFET, so the coils never run from the button supply."
+	(text "Relay holds itself on through contact 23-24. Losing OK or 12 V drops it. After the startup pulse, only the reset button can close it again (EV 6.1.6).\nA power cycle also restarts the pulse. The light goes out only after the pulse, when the coil is held AND the OK signal is high.\nThe reset button only switches a MOSFET, so the coils never run from the button supply. R89 and R90 hold the light lines high when healthy, so a broken line can be detected (T 11.9.2)."
 		(exclude_from_sim no)
 		(at 19.05 162.56 0)
 		(effects
@@ -7131,7 +7682,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "10k"
 			(at 204.47 117.348 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7184,7 +7735,7 @@
 				)
 			)
 		)
-		(property "Mfr #" "560112116014"
+		(property "Mfr #" "560112116005"
 			(at 204.47 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -11553,7 +12104,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "10k"
 			(at 204.47 43.688 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11606,7 +12157,7 @@
 				)
 			)
 		)
-		(property "Mfr #" "560112116014"
+		(property "Mfr #" "560112116005"
 			(at 204.47 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14124,4 +14675,324 @@
 			)
 		)
 	)
+	(symbol (lib_id "Timer:TLC555xD") (at 76.2 184.15 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "68a3c383-b91a-45c7-8b2c-41826b0171b6")
+		(property "Reference" "U10" (at 86.36 178.3 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "TLC555" (at 86.36 180.6 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 76.2 184.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 76.2 184.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 76.2 184.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "Texas Instruments" (at 76.2 184.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "TLC555IDR" (at 76.2 184.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Source" "Standard list (555 Timer)" (at 76.2 184.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "5b76f81c-427b-458d-a1c0-099475de34bd"))
+		(pin "2" (uuid "c32804e6-1c29-441a-9191-617b10bb110a"))
+		(pin "3" (uuid "50428e9d-cc42-425a-8dc1-a23eaf291d07"))
+		(pin "4" (uuid "9e7d34e1-ed39-401d-8378-66fd0c96275d"))
+		(pin "5" (uuid "26050bc1-8a50-490f-89bd-17786ef6bcb4"))
+		(pin "6" (uuid "74eda74a-00b0-4c9e-bae3-8edfdaa48b6d"))
+		(pin "7" (uuid "b7e043bb-c840-4e12-ba66-1dceb6e66096"))
+		(pin "8" (uuid "b4d0fe18-a560-45de-ae49-f6739bb19eb2"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "U10") (unit 1))))
+	)
+	(symbol (lib_id "power:+5V") (at 35.56 177.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "869a52be-a056-4f93-9c37-c22fb705af4b")
+		(property "Reference" "#PWR174" (at 38.1 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+5V" (at 35.56 174.0 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 35.56 177.8 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 35.56 177.8 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 35.56 177.8 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "d9e4dbf2-6367-4659-bfd0-84394355a9fd"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR174") (unit 1))))
+	)
+	(symbol (lib_id "Device:R_Small") (at 35.56 180.34 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "1cbdaa4b-6167-4457-a1ae-47d9fa2abd0e")
+		(property "Reference" "R87" (at 38.1 179.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2.2M" (at 38.1 181.61 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 35.56 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 35.56 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 35.56 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "Vishay" (at 35.56 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "CRCW06032M20FKEA" (at 35.56 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Source" "Not on list" (at 35.56 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Tolerance" "1%" (at 35.56 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "2a651d4d-305b-406d-a3f5-4be115808b06"))
+		(pin "2" (uuid "3716548a-fe01-4e4e-9ef2-21cb34edd37b"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "R87") (unit 1))))
+	)
+	(wire (pts (xy 35.56 182.88) (xy 35.56 184.15)) (stroke (width 0) (type default)) (uuid "e9311261-9a6d-4b1b-957f-82777cf5cd72"))
+	(symbol (lib_id "Device:C_Small") (at 35.56 186.69 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "67c98ae9-f478-462f-b484-0842995f1ecb")
+		(property "Reference" "C55" (at 38.1 185.42 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1u" (at 38.1 187.96 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 35.56 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 35.56 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 35.56 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "Wurth Elektronik" (at 35.56 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "885012206126" (at 35.56 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Source" "Team stock" (at 35.56 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "VRating" "50V" (at 35.56 186.69 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "ab4afbee-1dbb-4906-98d3-1e2efb473b73"))
+		(pin "2" (uuid "9c88ec59-dfd2-41d9-bb00-89a14ed7ec9a"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "C55") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 35.56 189.23 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "d3e85ceb-789b-4cf5-84e1-c925ecd89da8")
+		(property "Reference" "#PWR175" (at 38.1 187.95999999999998 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "GND" (hide yes) (at 35.56 193.03 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 35.56 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 35.56 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 35.56 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "2f9f945f-5008-42a9-8d1e-6cb33ad6efa9"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR175") (unit 1))))
+	)
+	(wire (pts (xy 35.56 184.15) (xy 60.96 184.15)) (stroke (width 0) (type default)) (uuid "35e70ac9-9e00-4e14-8d3a-05da73ad8430"))
+	(wire (pts (xy 60.96 181.61) (xy 60.96 184.15)) (stroke (width 0) (type default)) (uuid "351998e5-ffe1-4567-91a0-7d77d5b2cdf6"))
+	(wire (pts (xy 60.96 184.15) (xy 60.96 186.69)) (stroke (width 0) (type default)) (uuid "ecc64eba-2af2-476e-ac13-6fa36218d44e"))
+	(wire (pts (xy 60.96 181.61) (xy 66.04 181.61)) (stroke (width 0) (type default)) (uuid "6952cef0-10ab-4b77-a1b2-ac010b8dba8d"))
+	(wire (pts (xy 60.96 186.69) (xy 66.04 186.69)) (stroke (width 0) (type default)) (uuid "dceb11fe-740d-4268-9f89-dfd2fb605f86"))
+	(junction (at 35.56 184.15) (diameter 0) (color 0 0 0 0) (uuid "d32ecf96-1a50-4a3e-95fa-6ebedd4df0f4"))
+	(junction (at 60.96 184.15) (diameter 0) (color 0 0 0 0) (uuid "6c2d6be6-b127-462d-a5ba-a7f530da5e00"))
+	(symbol (lib_id "power:+5V") (at 48.26 177.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "be5cf598-ff31-4de0-8877-3cae196e4a27")
+		(property "Reference" "#PWR176" (at 50.8 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+5V" (at 48.26 174.0 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 48.26 177.8 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 48.26 177.8 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 48.26 177.8 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "31a9e90c-4bce-42fb-90e4-6406b8a1dbc5"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR176") (unit 1))))
+	)
+	(symbol (lib_id "Device:R_Small") (at 48.26 180.34 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f9ef8d88-e84d-4783-b7b7-fded01ace973")
+		(property "Reference" "R88" (at 50.8 179.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100k" (at 50.8 181.61 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 48.26 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 48.26 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 48.26 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "Wurth Elektronik" (at 48.26 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "560112116004" (at 48.26 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Source" "Team stock" (at 48.26 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Tolerance" "1%" (at 48.26 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0116f62b-ecc3-4d71-8778-0cc414bedaab"))
+		(pin "2" (uuid "b3232719-ebbc-4bbf-95e1-68ef9b4fa3ca"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "R88") (unit 1))))
+	)
+	(wire (pts (xy 48.26 182.88) (xy 48.26 189.23)) (stroke (width 0) (type default)) (uuid "dfef35c6-4a2d-475a-855b-bada72b68a0d"))
+	(symbol (lib_id "Device:C_Small") (at 48.26 191.77 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "c4327952-3645-4145-8163-6307252fd932")
+		(property "Reference" "C56" (at 50.8 190.5 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100n" (at 50.8 193.04000000000002 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 48.26 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 48.26 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 48.26 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "Wurth Elektronik" (at 48.26 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "885012206095" (at 48.26 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Source" "Team stock" (at 48.26 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "VRating" "50V" (at 48.26 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "992e547e-6e0f-4712-b0df-1b2a4b2a5a8a"))
+		(pin "2" (uuid "645b91a2-3ea4-431d-be72-ef2435517f48"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "C56") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 48.26 194.31 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "a6b67444-60da-4adc-8453-343c85d8db28")
+		(property "Reference" "#PWR177" (at 50.8 193.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "GND" (hide yes) (at 48.26 198.11 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 48.26 194.31 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 48.26 194.31 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 48.26 194.31 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "946f06a4-331d-4f63-ab49-0943c1062df7"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR177") (unit 1))))
+	)
+	(wire (pts (xy 48.26 189.23) (xy 66.04 189.23)) (stroke (width 0) (type default)) (uuid "2998e818-4172-4de3-b9fe-2fb5829421c2"))
+	(junction (at 48.26 189.23) (diameter 0) (color 0 0 0 0) (uuid "ac363583-4016-4564-a09c-75e7a59dbaee"))
+	(symbol (lib_id "power:+5V") (at 63.5 179.07 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f4e4e197-de50-4f94-8f51-dc6eaf7852ed")
+		(property "Reference" "#PWR178" (at 66.04 177.79999999999998 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+5V" (at 58.4 179.07 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 63.5 179.07 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 63.5 179.07 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 63.5 179.07 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "ece2999d-914b-4bd6-b80f-26294435f8b7"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR178") (unit 1))))
+	)
+	(wire (pts (xy 63.5 179.07) (xy 66.04 179.07)) (stroke (width 0) (type default)) (uuid "2c39f555-a352-467e-8149-3445c62ee56b"))
+	(wire (pts (xy 76.2 173.99) (xy 71.12 173.99)) (stroke (width 0) (type default)) (uuid "8df21827-0ce2-481c-b4fb-5660f61c4fe3"))
+	(symbol (lib_id "Device:C_Small") (at 68.58 173.99 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "38f243f5-9a85-4be1-a131-57005c5c28c0")
+		(property "Reference" "C57" (at 62.6 173.0 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10n" (at 62.6 175.0 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 68.58 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 68.58 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 68.58 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "Wurth Elektronik" (at 68.58 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "885012206089" (at 68.58 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Source" "Team stock" (at 68.58 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "VRating" "50V" (at 68.58 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "f35bd936-e879-4ff1-9fb2-77382ffa6eec"))
+		(pin "2" (uuid "27560354-71c6-4629-b465-922cc3b4f025"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "C57") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 66.04 173.99 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "18e4bd92-ce12-449b-9fba-15beaa110511")
+		(property "Reference" "#PWR179" (at 68.58000000000001 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "GND" (hide yes) (at 66.04 177.79000000000002 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 66.04 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 66.04 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 66.04 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "6da9ad39-80d7-4a8e-ada0-f21bdb245278"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR179") (unit 1))))
+	)
+	(wire (pts (xy 78.74 173.99) (xy 88.9 173.99)) (stroke (width 0) (type default)) (uuid "254f8ad1-4c85-449e-a1af-c44225d962c7"))
+	(symbol (lib_id "power:+5V") (at 88.9 173.99 270) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5e673b8a-7995-4050-8409-d82c97460f3f")
+		(property "Reference" "#PWR180" (at 91.44000000000001 172.72 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+5V" (at 94.6 173.99 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 88.9 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 88.9 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 88.9 173.99 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "501cab23-3d4d-4a15-ab14-42cdfd305b9e"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR180") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 76.2 194.31 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "435aa963-9e69-4602-9324-3e9f6d6e98d3")
+		(property "Reference" "#PWR181" (at 78.74000000000001 193.04 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "GND" (hide yes) (at 76.2 198.11 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 76.2 194.31 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 76.2 194.31 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 76.2 194.31 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "efba345d-289e-4809-8498-4d88c6d0bc0c"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR181") (unit 1))))
+	)
+	(symbol (lib_id "power:+5V") (at 107.95 177.8 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "2c1b8c6b-c6a2-4df8-8f1e-caa30a85183a")
+		(property "Reference" "#PWR182" (at 110.49000000000001 176.53 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+5V" (at 107.95 174.0 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 107.95 177.8 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 107.95 177.8 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 107.95 177.8 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "75637fa9-979f-476b-ab1f-9c02ebc8df0d"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR182") (unit 1))))
+	)
+	(symbol (lib_id "Device:C_Small") (at 107.95 180.34 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "ad5beac1-0595-4ea2-acd8-bbee18783909")
+		(property "Reference" "C58" (at 110.49000000000001 179.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100n" (at 110.49000000000001 181.61 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 107.95 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 107.95 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 107.95 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "Wurth Elektronik" (at 107.95 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "885012206095" (at 107.95 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Source" "Team stock" (at 107.95 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "VRating" "50V" (at 107.95 180.34 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "f7b56dd4-df50-4831-8e77-896ce4778be5"))
+		(pin "2" (uuid "3048107f-486a-4154-b1c9-d2feee57aa25"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "C58") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 107.95 182.88 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "25b25fdc-0b90-4c88-a540-960b572cd9b4")
+		(property "Reference" "#PWR183" (at 110.49000000000001 181.60999999999999 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "GND" (hide yes) (at 107.95 186.68 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 107.95 182.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 107.95 182.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 107.95 182.88 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "865d19b7-0835-42d7-99af-0ad73f110914"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR183") (unit 1))))
+	)
+	(wire (pts (xy 86.36 184.15) (xy 91.44 184.15)) (stroke (width 0) (type default)) (uuid "95a9f417-dcd9-4c4a-bdc6-ee253b90bd01"))
+	(label "STARTUP_PULSE" (at 91.44 184.15 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "4c6cb985-5e58-4624-8c50-f48d5e283efb"))
+	(symbol (lib_id "Device:D_Schottky") (at 35.56 57.15 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "acd7ac24-797c-49fa-aef4-e2766bc47c85")
+		(property "Reference" "D16" (at 33.660000000000004 52.56 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "NSR0530H" (at 33.660000000000004 54.56 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Diode_SMD:D_SOD-323" (at 35.56 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 35.56 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 35.56 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "onsemi" (at 35.56 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "NSR0530H" (at 35.56 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Dist" "LCSC" (at 35.56 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Dist #" "C556393" (at 35.56 57.15 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "b5d3a156-fbdc-4519-9429-50f5592cb23e"))
+		(pin "2" (uuid "6c309e1d-4f47-4399-abb1-90d7f0a4f512"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "D16") (unit 1))))
+	)
+	(label "STARTUP_PULSE" (at 35.56 53.34 90) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ce644ef6-9457-42c1-9bea-3ed3dc6fd1ae"))
+	(symbol (lib_id "Device:D_Schottky") (at 35.56 130.81 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "230117ac-864a-4fa6-9654-1273963b2ef3")
+		(property "Reference" "D17" (at 33.660000000000004 126.22 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "NSR0530H" (at 33.660000000000004 128.22 90) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Diode_SMD:D_SOD-323" (at 35.56 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 35.56 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 35.56 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "onsemi" (at 35.56 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "NSR0530H" (at 35.56 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Dist" "LCSC" (at 35.56 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Dist #" "C556393" (at 35.56 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "14ef879b-2eea-4aa9-82ed-4b3a36719aa5"))
+		(pin "2" (uuid "5f5dfc82-e9fa-45dd-8939-b47e9c35c220"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "D17") (unit 1))))
+	)
+	(label "STARTUP_PULSE" (at 35.56 127.0 90) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "7efdc140-2ab1-44ab-ba02-2199c1f400d1"))
+	(symbol (lib_id "Device:D_Schottky") (at 210.82 41.91 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "b78da23f-be51-4894-97fa-86f3c2ec1b9f")
+		(property "Reference" "D18" (at 212.72 38.82 90) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "NSR0530H" (at 212.72 40.82 90) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Diode_SMD:D_SOD-323" (at 210.82 41.91 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 210.82 41.91 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 210.82 41.91 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "onsemi" (at 210.82 41.91 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "NSR0530H" (at 210.82 41.91 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Dist" "LCSC" (at 210.82 41.91 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Dist #" "C556393" (at 210.82 41.91 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "29669ee1-eda4-4bb7-a2ac-59b54677b582"))
+		(pin "2" (uuid "663ca8b1-8c1a-4c26-b79d-f3795c78ceeb"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "D18") (unit 1))))
+	)
+	(label "STARTUP_PULSE" (at 210.82 38.1 90) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d9f4eb59-dc5c-44ed-b873-c20c4b12f135"))
+	(symbol (lib_id "Device:D_Schottky") (at 210.82 115.57 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "18994ac2-0b5a-4af8-be86-8c7fbeaa1b93")
+		(property "Reference" "D19" (at 212.72 112.47999999999999 90) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Value" "NSR0530H" (at 212.72 114.47999999999999 90) (effects (font (size 1.27 1.27)) (justify right)))
+		(property "Footprint" "Diode_SMD:D_SOD-323" (at 210.82 115.57 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 210.82 115.57 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 210.82 115.57 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "onsemi" (at 210.82 115.57 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "NSR0530H" (at 210.82 115.57 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Dist" "LCSC" (at 210.82 115.57 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Dist #" "C556393" (at 210.82 115.57 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "394bc45e-af50-4ba4-bb8a-5f2c5e9bb914"))
+		(pin "2" (uuid "ea6be834-32ec-4db2-a093-c2f75fc617dc"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "D19") (unit 1))))
+	)
+	(label "STARTUP_PULSE" (at 210.82 111.75999999999999 90) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "9345dfd0-fd0f-45ff-b4c6-ab070f6490fb"))
+	(symbol (lib_id "power:+12V") (at 229.87 33.02 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f619e36b-0e1c-41ad-a08c-5c2cc9bb2f14")
+		(property "Reference" "#PWR184" (at 232.41 31.750000000000004 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+12V" (at 229.87 29.220000000000002 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 229.87 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 229.87 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 229.87 33.02 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "c705ca09-c1fa-4145-bcc6-3298a664a81b"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR184") (unit 1))))
+	)
+	(symbol (lib_id "Device:R_Small") (at 229.87 35.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "cc7dd3da-51e3-4988-b75c-f982bd7b8af9")
+		(property "Reference" "R89" (at 232.41 34.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "4k7" (at 232.41 36.830000000000005 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 229.87 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 229.87 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 229.87 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "Wurth Elektronik" (at 229.87 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "560112116006" (at 229.87 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Source" "Team stock" (at 229.87 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Tolerance" "1%" (at 229.87 35.56 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "6b9a1e41-66a5-453a-bf91-53a014097196"))
+		(pin "2" (uuid "dae49f88-2860-4d8d-84c9-46ee5eaaa24e"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "R89") (unit 1))))
+	)
+	(junction (at 229.87 38.1) (diameter 0) (color 0 0 0 0) (uuid "0659637c-48f2-4910-a9fc-bfc1da7d090f"))
+	(symbol (lib_id "power:+12V") (at 229.87 106.67999999999999 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "92959e6b-2684-44ba-981e-c323b72e6603")
+		(property "Reference" "#PWR185" (at 232.41 105.41 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "+12V" (at 229.87 102.88 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 229.87 106.67999999999999 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 229.87 106.67999999999999 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 229.87 106.67999999999999 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "c45b0566-339d-44a8-be4d-a9add4d3b9bf"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "#PWR185") (unit 1))))
+	)
+	(symbol (lib_id "Device:R_Small") (at 229.87 109.22 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "0d21cd9c-56a9-430a-812f-906834485a04")
+		(property "Reference" "R90" (at 232.41 107.95 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "4k7" (at 232.41 110.49 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 229.87 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 229.87 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 229.87 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr" "Wurth Elektronik" (at 229.87 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Mfr #" "560112116006" (at 229.87 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Source" "Team stock" (at 229.87 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Tolerance" "1%" (at 229.87 109.22 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "a1ba943f-caca-4a01-9727-f0b099724935"))
+		(pin "2" (uuid "3baf6197-0c87-414b-8002-b723bf1c4cfe"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "R90") (unit 1))))
+	)
+	(junction (at 229.87 111.76) (diameter 0) (color 0 0 0 0) (uuid "ffc62df9-1335-4ce3-ba42-645ad1d58225"))
+	(text "Startup Pulse (hardware only)" (exclude_from_sim no) (at 16.51 170.6 0) (effects (font (size 2 2)) (justify left bottom)) (uuid "aa19a155-c874-47af-9dc9-2479cc5fcd57"))
+	(rectangle (start 16.51 171.45) (end 172.72 197.4) (stroke (width 0) (type default)) (fill (type none)) (uuid "4290f101-60bf-45c4-bd3b-f6a336eeefb8"))
+	(text "One 2.4 s pulse at power-up (1.9 to 2.9 s with tolerances).\nIt lights both lights (T 11.9.6) and lets each latch\nclose if its OK signal is high. After that, only the\nreset button can close a latch." (exclude_from_sim no) (at 113 188 0) (effects (font (size 1.1 1.1)) (justify left)) (uuid "f66e3a93-eb47-4105-a623-b50d7b720dd3"))
 )

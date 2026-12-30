@@ -63,7 +63,8 @@ MOSFETs, diodes and ESD parts were checked for pin order and voltage. All correc
 | Inrush | about 0.12 A over 2.5 ms | |
 | SHDN and FLT pins | unconnected | allowed: SHDN pulls itself up |
 
-A retry cannot close a latch: both relays drop when 12 V goes, and stay off until someone presses reset.
+Both relays drop when 12 V goes. **Changed 30 December 2026:** the startup pulse runs again when power returns, so an eFuse
+retry or power cycle closes each latch again if its OK signal is high. Before this change they stayed off until reset.
 
 ## MCU pin map
 

@@ -14,7 +14,8 @@ mounting holes as the Bender IR155 IMD, so the two can be stacked.
 
 * **Isolated Daisy Chain Ring to the Segments** (BQ79600-Q1 and Wurth 74942302)
 * **AMS and IMD Shutdown Latches**
-  * Separate relays, reset only by the reset buttons
+  * Separate relays. After a trip, reset with the reset buttons
+  * 2.4 s hardware light test at power-up, which also closes each latch if its OK signal is high
   * The IMD latch works without the microcontroller
 * **STM32G474 Microcontroller with Hardware Watchdog**
 * **14-pin STDC14 Programming Header**, the same as on charger-distribution

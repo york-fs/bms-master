@@ -63,8 +63,9 @@ MOSFETs, diodes and ESD parts were checked for pin order and voltage. All correc
 | Inrush | about 0.12 A over 2.5 ms | |
 | SHDN and FLT pins | unconnected | allowed: SHDN pulls itself up |
 
-Both relays drop when 12 V goes. **Changed 30 December 2026:** the startup pulse runs again when power returns, so an eFuse
-retry or power cycle closes each latch again if its OK signal is high. Before this change they stayed off until reset.
+Both relays drop when 12 V goes. **Changed 30 December 2026:** a startup pulse closes each latch at power-up if its OK signal
+is high. Power losses up to about 0.5 s, including eFuse retries, do not restart the pulse, so they cannot clear a trip
+(simulated). Turning the power off for about 1 s or more does restart it. Before this change the relays stayed off until reset.
 
 ## MCU pin map
 

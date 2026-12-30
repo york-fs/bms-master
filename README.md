@@ -18,6 +18,7 @@ mounting holes as the Bender IR155 IMD, so the two can be stacked.
   * 2.4 s hardware light test at power-up, which also closes each latch if its OK signal is high
   * The IMD latch works without the microcontroller
 * **STM32G474 Microcontroller with Hardware Watchdog**
+  * 16 MHz crystal. Rev B used 8 MHz, so set `HSE_VALUE` and the PLL to match
 * **14-pin STDC14 Programming Header**, the same as on charger-distribution
 * **Two CAN Buses**: car CAN (CAN FD capable) and IVT-S shunt
 * **Two Hall Effect Current Sensor Inputs** as a backup to the shunt
@@ -25,7 +26,7 @@ mounting holes as the Bender IR155 IMD, so the two can be stacked.
 
 This board must be conformal coated to meet EV 4.3.6.
 
-![Preview Render](https://york-fs.github.io/bms-master/preview.jpg)
+![Render Preview](docs/render.jpg)
 
 ## Cloning
 

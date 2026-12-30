@@ -132,8 +132,8 @@ Mistakes in the team sheet:
 
 ## Accepted as they are
 
-* **Crystal capacitors.** The crystal wants a 20 pF load, and 22 pF parts give about 16 pF. It will run slightly fast, far
-  inside what CAN allows. 33 pF would be exact but is not in stock.
+* **Crystal.** Changed on 30 December to the 16 MHz Wurth 830107878109 (12 pF load), the same part as on
+  charger-distribution, with 15 pF capacitors. The capacitors are not in stock. Firmware must be set for 16 MHz.
 * **Hall reference pin** is not used. Firmware must zero the sensors at start-up, as it does today.
 * **Watchdog capacitor.** TI prefers C0G. 47 nF in stock is X7R, so allow for about 130 to 185 ms.
 

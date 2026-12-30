@@ -21,7 +21,7 @@ Qty,References,Value,Footprint,Manufacturer,Part number,Team list (29 Dec 2026)
 1,U3,MCP1700T-3302E/MB,SOT-89-3,Microchip Tech,MCP1700T-3302E/MB,In stock
 8,C16 C17 C19 C26 C34 C38 C56 C58,100n,C_0603_1608Metric,Wurth Elektronik,885012206095,In stock
 1,C18,47n,C_0603_1608Metric,Wurth Elektronik,885012206093,In stock
-2,C20 C21,22p,C_0603_1608Metric,Wurth Elektronik,885012006053,In stock
+2,C20 C21,15p,C_0603_1608Metric,Wurth Elektronik,885012006003,Not on list
 3,D4 D12 D15,Red,LED_0603_1608Metric,Foshan NationStar Optoelectronics,NCD0603R1,"On list, not stocked"
 1,J7,Connector,FTSH-107-XX-YYY-D-K,Samtec,FTSH-107-01-L-D-K,Not on list
 1,R13,470,R_0603_1608Metric,Wurth Elektronik,560112116067,In stock
@@ -30,7 +30,7 @@ Qty,References,Value,Footprint,Manufacturer,Part number,Team list (29 Dec 2026)
 1,U4,STM32G474RET6,LQFP-64_10x10mm_P0.5mm,STMicroelectronics,STM32G474RET6,"On list, not stocked"
 1,U5,TPS3851G33S,VSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm,Texas Instruments,TPS3851G33SDRBR,"On list, not stocked"
 1,U6,M24C64-R,SOIC-8_3.9x4.9mm_P1.27mm,STMicroelectronics,M24C64-RMN6TP,In stock
-1,Y1,8M,Crystal_SMD_5032-2Pin_5.0x3.2mm,YXC,X50328MSB2GI,Not on list
+1,Y1,16 MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,Wurth Elektronik,830107878109,Not on list
 3,C23 C24 C25,220n,C_0603_1608Metric,Wurth Elektronik,885012206125,In stock
 11,C27 C28 C29 C30 C31 C32 C35 C36 C39 C40 C63,100p,C_0603_1608Metric,Wurth Elektronik,885012006057,In stock
 2,D6 D7,ESD562-Q1,SOT-23,Texas Instruments,ESD562DBZRQ1,Not on list

@@ -2932,6 +2932,196 @@
 			)
 			(embedded_fonts no)
 		)
+	
+		(symbol "Jumper:SolderJumper_2_Bridged"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SolderJumper_2_Bridged"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SolderJumper*Bridged*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_0_1"
+				(rectangle
+					(start -0.508 0.508)
+					(end 0.508 -0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SolderJumper_2_Bridged_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 16.51 96.52)
@@ -14872,6 +15062,21 @@
 	)
 	(wire (pts (xy 86.36 184.15) (xy 91.44 184.15)) (stroke (width 0) (type default)) (uuid "95a9f417-dcd9-4c4a-bdc6-ee253b90bd01"))
 	(label "STARTUP_PULSE" (at 91.44 184.15 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "4c6cb985-5e58-4624-8c50-f48d5e283efb"))
+	(junction (at 91.44 184.15) (diameter 0) (color 0 0 0 0) (uuid "9bd9d686-22bd-4666-96f1-8c919682a4c1"))
+	(wire (pts (xy 91.44 184.15) (xy 91.44 191.77)) (stroke (width 0) (type default)) (uuid "5f077f38-3e8e-477c-8107-fe33331210cb"))
+	(wire (pts (xy 91.44 191.77) (xy 93.98 191.77)) (stroke (width 0) (type default)) (uuid "5c30f494-d2c7-49bf-b3b1-4cfeb81df79f"))
+	(symbol (lib_id "Jumper:SolderJumper_2_Bridged") (at 99.06 191.77 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files no) (dnp no) (uuid "78733afd-c012-41ac-9bb8-53b1c37aeb5d")
+		(property "Reference" "JP1" (at 99.06 189.23 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "AUTO_LATCH" (at 99.06 194.31 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm" (at 99.06 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 99.06 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "Solder jumper: bridged enables auto-latch at power-up; cut for lamp test only" (at 99.06 191.77 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "27be5e60-0ed0-458e-b965-902af862bb4c"))
+		(pin "2" (uuid "0127cac9-d1b8-479d-bc25-311580bf39c2"))
+		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "JP1") (unit 1))))
+	)
+	(wire (pts (xy 104.14 191.77) (xy 106.68 191.77)) (stroke (width 0) (type default)) (uuid "e60c3cc8-aa54-4a58-b65d-8252d82fafeb"))
+	(label "AUTO_LATCH_PULSE" (at 106.68 191.77 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "944f3d00-2812-4dee-b658-e94c3d647bef"))
 	(symbol (lib_id "Device:D_Schottky") (at 35.56 57.15 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "acd7ac24-797c-49fa-aef4-e2766bc47c85")
 		(property "Reference" "D16" (at 33.660000000000004 52.56 90) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Value" "NSR0530H" (at 33.660000000000004 54.56 90) (effects (font (size 1.27 1.27)) (justify left)))
@@ -14886,7 +15091,7 @@
 		(pin "2" (uuid "6c309e1d-4f47-4399-abb1-90d7f0a4f512"))
 		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "D16") (unit 1))))
 	)
-	(label "STARTUP_PULSE" (at 35.56 53.34 90) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ce644ef6-9457-42c1-9bea-3ed3dc6fd1ae"))
+	(label "AUTO_LATCH_PULSE" (at 35.56 53.34 90) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "ce644ef6-9457-42c1-9bea-3ed3dc6fd1ae"))
 	(symbol (lib_id "Device:D_Schottky") (at 35.56 130.81 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "230117ac-864a-4fa6-9654-1273963b2ef3")
 		(property "Reference" "D17" (at 33.660000000000004 126.22 90) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Value" "NSR0530H" (at 33.660000000000004 128.22 90) (effects (font (size 1.27 1.27)) (justify left)))
@@ -14901,7 +15106,7 @@
 		(pin "2" (uuid "5f5dfc82-e9fa-45dd-8939-b47e9c35c220"))
 		(instances (project "bms_master" (path "/b3236de9-7e00-5e39-8319-00bdf2273664/7e6b1e76-a29f-5c56-87f5-14a58769b979" (reference "D17") (unit 1))))
 	)
-	(label "STARTUP_PULSE" (at 35.56 127.0 90) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "7efdc140-2ab1-44ab-ba02-2199c1f400d1"))
+	(label "AUTO_LATCH_PULSE" (at 35.56 127.0 90) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "7efdc140-2ab1-44ab-ba02-2199c1f400d1"))
 	(symbol (lib_id "Device:D_Schottky") (at 210.82 41.91 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "b78da23f-be51-4894-97fa-86f3c2ec1b9f")
 		(property "Reference" "D18" (at 212.72 38.82 90) (effects (font (size 1.27 1.27)) (justify right)))
 		(property "Value" "NSR0530H" (at 212.72 40.82 90) (effects (font (size 1.27 1.27)) (justify right)))
@@ -15189,5 +15394,5 @@
 	)
 	(junction (at 153.67 177.8) (diameter 0) (color 0 0 0 0) (uuid "47d8cbb9-f8ab-49b1-9eca-54fc14435432"))
 	(label "STARTUP_TRIG" (at 156.21 177.8 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "673fc550-79a1-49bf-b16d-62880e387531"))
-	(text "One 2.4 s pulse at power-up (1.9 to 2.9 s). It lights both lights (T 11.9.6)\nand lets each latch close if its OK is high. C64 stays charged through a\nshort power dip, so a dip cannot clear a trip. After that, only the reset\nbutton can close a latch." (exclude_from_sim no) (at 113 190.8 0) (effects (font (size 1 1)) (justify left)) (uuid "bc7e919c-bbe4-4ff6-9c26-50dc22efa362"))
+	(text "2.4 s pulse at power-up (T 11.9.6): lights both lamps and, with\nJP1 bridged, closes each latch if OK is high. Cut JP1 to require\nmanual reset while keeping the lamp test. C64 holds charge\nacross short power dips so a dip cannot clear a trip." (exclude_from_sim no) (at 125 189.8 0) (effects (font (size 1 1)) (justify left)) (uuid "bc7e919c-bbe4-4ff6-9c26-50dc22efa362"))
 )
